@@ -1,7 +1,7 @@
 {
   "genre": "gokokuin",
-  "version": "20261005.163552",
-  "updated_at": "2026-10-05T07:35:52Z",
+  "version": "20261218.155749",
+  "updated_at": "2026-12-18T06:57:49Z",
   "spots": [
     {
       "spot_id": "spot_gokokuin-0001",
@@ -2740,6 +2740,118 @@
         {
           "item_id": "item_gokokuin-0098",
           "item_name": "苫前神社",
+          "status": "active",
+          "acquisition_condition": "",
+          "tags": [],
+          "image_url": "assets/images/items/placeholder_item.png"
+        }
+      ]
+    },
+    {
+      "spot_id": "spot_gokokuin-0099",
+      "name": "鏡忍寺",
+      "latitude": 35.794,
+      "longitude": 140.6233,
+      "prefecture": "千葉県",
+      "region": "東日本",
+      "district": "関東",
+      "address": "千葉県鴨川市広場1413",
+      "contact": "",
+      "business_hours": "",
+      "winter_business_hours": "",
+      "official_url": "https://temple.nichiren.or.jp/1031152-kyouninji/",
+      "image_urls": [
+        "assets/images/spots/placeholder_spot.png"
+      ],
+      "note": "",
+      "items": [
+        {
+          "item_id": "item_gokokuin-0099",
+          "item_name": "鏡忍寺",
+          "status": "active",
+          "acquisition_condition": "",
+          "tags": [],
+          "image_url": "assets/images/items/placeholder_item.png"
+        }
+      ]
+    },
+    {
+      "spot_id": "spot_gokokuin-0100",
+      "name": "志賀理和氣神社",
+      "latitude": 39.5479774030533,
+      "longitude": 141.173095083245,
+      "prefecture": "岩手県",
+      "region": "東日本",
+      "district": "東北",
+      "address": "岩手県紫波郡紫波町桜町字本町川原3-1",
+      "contact": "",
+      "business_hours": "",
+      "winter_business_hours": "",
+      "official_url": "https://shikariwakejinja.jp/",
+      "image_urls": [
+        "assets/images/spots/placeholder_spot.png"
+      ],
+      "note": "",
+      "items": [
+        {
+          "item_id": "item_gokokuin-0100",
+          "item_name": "志賀理和氣神社",
+          "status": "active",
+          "acquisition_condition": "",
+          "tags": [],
+          "image_url": "assets/images/items/placeholder_item.png"
+        }
+      ]
+    },
+    {
+      "spot_id": "spot_gokokuin-0101",
+      "name": "三坂神社",
+      "latitude": 34.1455936599962,
+      "longitude": 131.616716967717,
+      "prefecture": "山口県",
+      "region": "東日本",
+      "district": "中国",
+      "address": "山口県山口市徳地岸見557",
+      "contact": "",
+      "business_hours": "",
+      "winter_business_hours": "",
+      "official_url": "https://misakajinja.com/",
+      "image_urls": [
+        "assets/images/spots/placeholder_spot.png"
+      ],
+      "note": "",
+      "items": [
+        {
+          "item_id": "item_gokokuin-0101",
+          "item_name": "三坂神社",
+          "status": "active",
+          "acquisition_condition": "",
+          "tags": [],
+          "image_url": "assets/images/items/placeholder_item.png"
+        }
+      ]
+    },
+    {
+      "spot_id": "spot_gokokuin-0102",
+      "name": "曹洞宗 金山 長福寺",
+      "latitude": 35.6592121403197,
+      "longitude": 137.160277353827,
+      "prefecture": "岐阜県",
+      "region": "東日本",
+      "district": "中部",
+      "address": "岐阜県下呂市金山町金山2164-1",
+      "contact": "",
+      "business_hours": "",
+      "winter_business_hours": "",
+      "official_url": "https://www.instagram.com/kinzan_chofukuji/",
+      "image_urls": [
+        "assets/images/spots/placeholder_spot.png"
+      ],
+      "note": "",
+      "items": [
+        {
+          "item_id": "item_gokokuin-0102",
+          "item_name": "曹洞宗 金山 長福寺",
           "status": "active",
           "acquisition_condition": "",
           "tags": [],
